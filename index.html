@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab da Dhaba | Home</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top site-navbar">
+        <div class="container py-2">
+            <a class="navbar-brand brand-lockup" href="index.html">
+                <span class="brand-kicker">Chennai meets Punjab</span>
+                <span class="brand-title">Punjab da Dhaba</span>
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="menu" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Book</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-shell">
+            <div class="container py-5 py-lg-6">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <span id="serviceStatusBadge" class="badge rounded-pill status-pill text-bg-success">Open Now</span>
+                        <h1 class="hero-title mt-4 mb-3">A richer dhaba experience.</h1>
+                        <p class="hero-copy mb-4">Explore dishes, plan a table, and discover what makes our Punjabi kitchen feel warm, bold, and unmistakably alive in Chennai.</p>
+                        <div class="d-flex flex-wrap gap-3 mb-4">
+                            <a href="menu.html" class="btn btn-warning btn-lg rounded-pill px-4">Browse the menu</a>
+                            <a href="contact.html" class="btn btn-outline-light btn-lg rounded-pill px-4">Reserve a table</a>
+                        </div>
+                        <p id="serviceStatusCopy" class="hero-subcopy mb-0">Fresh rotis, curries, and desserts are being served right now.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-media-card">
+                            <img src="assets/images/north-thali.jpg" alt="North Indian thali from Punjab da Dhaba" class="img-fluid hero-media-image">
+                            <div class="hero-floating-card">
+                                <p class="eyebrow mb-2">Daily rhythm</p>
+                                <h2 class="h4 mb-2">Lunch to late dinner</h2>
+                                <p class="mb-0 text-body-secondary">Mon-Fri: 11:00 AM - 10:30 PM<br>Sat-Sun: 11:00 AM - 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-shell">
+            <div class="container">
+                <div class="row g-4" id="homeStats"></div>
+            </div>
+        </section>
+
+        <section class="section-shell pt-0">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow mb-2">Kitchen showcase</p>
+                    <h2 class="display-heading mb-0">A quick look at the plates, grill, and desserts guests remember</h2>
+                </div>
+    
+                <div id="homeDishCarousel" class="carousel slide showcase-carousel mt-4" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#homeDishCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#homeDishCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#homeDishCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    
+                    <div class="carousel-inner rounded-5 overflow-hidden shadow-lg">
+                        <div class="carousel-item active">
+                            <div class="showcase-slide position-relative">
+                                <img src="assets/images/north-thali.jpg" class="d-block showcase-image" alt="North Indian thali platter">
+                                <div class="showcase-overlay"></div>
+                                <div class="carousel-caption showcase-caption text-start">
+                                    <p class="eyebrow mb-2 text-white-50">Signature spread</p>
+                                    <h3 class="h2 text-white">A full thali that captures the breadth of the kitchen</h3>
+                                    <p class="mb-0 text-white">Curries, breads, rice, dessert, and cooling sides arranged for guests who want the complete dhaba mood.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="showcase-slide position-relative">
+                                <img src="assets/images/butter-chicken.jpg" class="d-block showcase-image" alt="Butter chicken in rich makhani gravy">
+                                <div class="showcase-overlay"></div>
+                                <div class="carousel-caption showcase-caption text-start">
+                                    <p class="eyebrow mb-2 text-white-50">Creamy favorite</p>
+                                    <h3 class="h2 text-white">Butter chicken still leads the comfort-food orders</h3>
+                                    <p class="mb-0 text-white">Roasted chicken, glossy makhani sauce, and naan on standby make this the easiest crowd-pleaser on the menu.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="showcase-slide position-relative">
+                                <img src="assets/images/gajar-halwa.jpg" class="d-block showcase-image" alt="Gajar ka halwa dessert">
+                                <div class="showcase-overlay"></div>
+                                <div class="carousel-caption showcase-caption text-start">
+                                    <p class="eyebrow mb-2 text-white-50">Sweet finish</p>
+                                    <h3 class="h2 text-white">Dessert deserves a spotlight too</h3>
+                                    <p class="mb-0 text-white">The halwa closes meals with warmth, texture, and enough richness to make the last spoonful count.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#homeDishCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#homeDishCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+            <section class="section-shell pt-0">
+                <div class="container">
+                    <div class="section-heading d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3">
+                        <div>
+                            <p class="eyebrow mb-2">Today on the pass</p>
+                            <h2 class="display-heading mb-0">Spotlight dish</h2>
+                        </div>
+                        <button id="shuffleSpecial" type="button" class="btn btn-outline-dark rounded-pill px-4">Show another special</button>
+                    </div>
+                    <div id="specialSpotlight" class="spotlight-card mt-4"></div>
+                </div>
+            </section>
+
+            <section class="section-shell">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="eyebrow mb-2">Guest favorites</p>
+                        <h2 class="display-heading mb-0">The dishes people keep coming back for</h2>
+                    </div>
+                    <div class="row g-4 mt-1" id="featuredGrid"></div>
+                </div>
+            </section>
+
+            <section class="section-shell section-dark">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="eyebrow mb-2 text-warning">Voices from the tables</p>
+                        <h2 class="display-heading text-white mb-0">A homely dine should still feel personal</h2>
+                    </div>
+                    <div id="guestVoices" class="carousel slide mt-4" data-bs-ride="carousel">
+                        <div class="carousel-indicators" id="testimonialIndicators"></div>
+                        <div class="carousel-inner" id="testimonialInner"></div>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <footer class="footer-shell">
+        <div class="container d-flex flex-column flex-lg-row justify-content-between gap-3">
+            <p class="mb-0">Copyright <span id="footerYear"></span></p>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

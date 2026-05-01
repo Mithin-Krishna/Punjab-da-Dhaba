@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab da Dhaba | Menu</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="menu">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top site-navbar">
+        <div class="container py-2">
+            <a class="navbar-brand brand-lockup" href="index.html">
+                <span class="brand-kicker">Chennai meets Punjab</span>
+                <span class="brand-title">Punjab da Dhaba</span>
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="menu" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Book</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-banner">
+            <div class="container py-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <p class="eyebrow mb-2">Interactive menu</p>
+                        <h1 class="display-heading mb-3">Authentic flavors, clay-oven classics, and soulful spices. Explore our dine-in menu below.</h1>
+                        <p class="banner-copy mb-0">Use the filters below to explore dishes by category, dietary type, or price, then open any dish for a quick closer look.</p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="summary-strip">
+                            <div>
+                                <span class="summary-label">Visible dishes</span>
+                                <strong id="menuResultCount">00</strong>
+                            </div>
+                            <div>
+                                <span class="summary-label">Avg. price</span>
+                                <strong id="menuAveragePrice">Rs. 0</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-shell">
+            <div class="container">
+                <div class="filter-shell">
+                    <div class="row g-3 align-items-end">
+                        <div class="col-lg-5">
+                            <label for="menuSearch" class="form-label">Search dishes</label>
+                            <input type="search" class="form-control form-control-lg" id="menuSearch" placeholder="Try butter, lassi, kebab...">
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <label for="typeFilter" class="form-label">Dietary type</label>
+                            <select id="typeFilter" class="form-select form-select-lg">
+                                <option value="all">All types</option>
+                                <option value="veg">Vegetarian</option>
+                                <option value="non-veg">Non-vegetarian</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <label for="sortBy" class="form-label">Sort by</label>
+                            <select id="sortBy" class="form-select form-select-lg">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to high</option>
+                                <option value="price-high">Price: High to low</option>
+                                <option value="spice-high">Spice level</option>
+                            </select>
+                        </div>
+                        <div class="col-lg-1 d-grid">
+                            <button id="clearFilters" type="button" class="btn btn-outline-dark btn-lg">Reset</button>
+                        </div>
+                    </div>
+                    <div id="categoryFilters" class="d-flex flex-wrap gap-2 mt-4"></div>
+                </div>
+
+                <div class="row g-4 mt-1">
+                    <div class="col-12">
+                        <div class="row g-4" id="menuGrid"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="dishModal" tabindex="-1" aria-labelledby="dishModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header border-0">
+                    <h2 class="modal-title h4" id="dishModalLabel">Dish details</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-0" id="dishModalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-shell">
+        <div class="container d-flex flex-column flex-lg-row justify-content-between gap-3">
+            <p class="mb-0">Copyright <span id="footerYear"></span></p>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
